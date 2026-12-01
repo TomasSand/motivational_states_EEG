@@ -1,0 +1,13 @@
+# EEG data, derived datasets and trained models must never be committed
+*.set
+*.fdt
+*.pkl
+*.xlsx
+*.mp4
+eeglab_data_*/
+loso_analisis_*/
+model_def*/
+modelli_def*/
+results_*/
+__pycache__/
+.DS_Store
